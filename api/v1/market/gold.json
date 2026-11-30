@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-30T01:26:24.336264+07:00",
+  "updatedAt": "2026-11-30T17:53:57.148442+07:00",
   "updatedDate": "2026-11-30",
-  "updatedTime": "01:26:24 (GMT+7)",
+  "updatedTime": "17:53:57 (GMT+7)",
   "source": "Thị trường Vàng Việt Nam & Tổng hợp Trực tuyến",
   "unit": "triệu đồng / lượng",
   "items": [
@@ -10,22 +10,22 @@
       "brand": "SJC",
       "name": "Vàng miếng SJC 1L - 10L",
       "city": "Toàn quốc",
-      "buy": 131.0,
-      "sell": 136.0,
-      "buyPerChi": 13.1,
-      "sellPerChi": 13.6,
-      "change": 0.0
+      "buy": 131.2,
+      "sell": 135.7,
+      "buyPerChi": 13.12,
+      "sellPerChi": 13.57,
+      "change": -0.3
     },
     {
       "id": "sjc_nhan",
       "brand": "SJC",
       "name": "Vàng nhẫn SJC 99,99% (1-5 chỉ)",
       "city": "Toàn quốc",
-      "buy": 130.8,
-      "sell": 135.8,
-      "buyPerChi": 13.08,
-      "sellPerChi": 13.58,
-      "change": 0.0
+      "buy": 131.0,
+      "sell": 135.5,
+      "buyPerChi": 13.1,
+      "sellPerChi": 13.55,
+      "change": -0.3
     },
     {
       "id": "doji_hn",
@@ -54,22 +54,22 @@
       "brand": "Thị Trường",
       "name": "Vàng Tây 18K (75% Au)",
       "city": "Toàn quốc",
-      "buy": 98.1,
-      "sell": 101.85,
-      "buyPerChi": 9.81,
-      "sellPerChi": 10.18,
-      "change": 0.0
+      "buy": 98.25,
+      "sell": 101.62,
+      "buyPerChi": 9.82,
+      "sellPerChi": 10.16,
+      "change": -0.23
     },
     {
       "id": "gold_14k",
       "brand": "Thị Trường",
       "name": "Vàng Tây 14K (58.3% Au)",
       "city": "Toàn quốc",
-      "buy": 76.26,
-      "sell": 79.17,
-      "buyPerChi": 7.63,
-      "sellPerChi": 7.92,
-      "change": 0.0
+      "buy": 76.37,
+      "sell": 79.0,
+      "buyPerChi": 7.64,
+      "sellPerChi": 7.9,
+      "change": -0.17
     },
     {
       "id": "doji_hcm",
@@ -98,11 +98,11 @@
       "brand": "Thị Trường",
       "name": "Vàng 24K (99.99% - Nữ trang)",
       "city": "Toàn quốc",
-      "buy": 129.49,
-      "sell": 134.44,
-      "buyPerChi": 12.95,
-      "sellPerChi": 13.44,
-      "change": 0.0
+      "buy": 129.69,
+      "sell": 134.15,
+      "buyPerChi": 12.97,
+      "sellPerChi": 13.42,
+      "change": -0.29
     }
   ]
 }
