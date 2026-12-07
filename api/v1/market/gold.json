@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-07T01:26:02.408265+07:00",
+  "updatedAt": "2026-12-07T17:51:29.786835+07:00",
   "updatedDate": "2026-12-07",
-  "updatedTime": "01:26:02 (GMT+7)",
+  "updatedTime": "17:51:29 (GMT+7)",
   "source": "Thị trường Vàng Việt Nam & Tổng hợp Trực tuyến",
   "unit": "triệu đồng / lượng",
   "items": [
@@ -10,33 +10,33 @@
       "brand": "SJC",
       "name": "Vàng miếng SJC 1L - 10L",
       "city": "Toàn quốc",
-      "buy": 134.0,
-      "sell": 138.0,
-      "buyPerChi": 13.4,
-      "sellPerChi": 13.8,
-      "change": 0.0
+      "buy": 133.0,
+      "sell": 137.0,
+      "buyPerChi": 13.3,
+      "sellPerChi": 13.7,
+      "change": -1.0
     },
     {
       "id": "sjc_nhan",
       "brand": "SJC",
       "name": "Vàng nhẫn SJC 99,99% (1-5 chỉ)",
       "city": "Toàn quốc",
-      "buy": 133.8,
-      "sell": 137.8,
-      "buyPerChi": 13.38,
-      "sellPerChi": 13.78,
-      "change": 0.0
+      "buy": 132.8,
+      "sell": 136.8,
+      "buyPerChi": 13.28,
+      "sellPerChi": 13.68,
+      "change": -1.0
     },
     {
       "id": "doji_hn",
       "brand": "DOJI",
       "name": "DOJI Hưng Thịnh Vượng 9999",
       "city": "Toàn quốc",
-      "buy": 133.0,
-      "sell": 138.0,
-      "buyPerChi": 13.3,
-      "sellPerChi": 13.8,
-      "change": 0.0
+      "buy": 132.5,
+      "sell": 137.0,
+      "buyPerChi": 13.25,
+      "sellPerChi": 13.7,
+      "change": -1.0
     },
     {
       "id": "pnj_gold",
@@ -54,55 +54,55 @@
       "brand": "Thị Trường",
       "name": "Vàng Tây 18K (75% Au)",
       "city": "Toàn quốc",
-      "buy": 100.35,
-      "sell": 103.35,
-      "buyPerChi": 10.04,
-      "sellPerChi": 10.33,
-      "change": 0.0
+      "buy": 99.6,
+      "sell": 102.6,
+      "buyPerChi": 9.96,
+      "sellPerChi": 10.26,
+      "change": -0.75
     },
     {
       "id": "gold_14k",
       "brand": "Thị Trường",
       "name": "Vàng Tây 14K (58.3% Au)",
       "city": "Toàn quốc",
-      "buy": 78.01,
-      "sell": 80.34,
-      "buyPerChi": 7.8,
-      "sellPerChi": 8.03,
-      "change": 0.0
+      "buy": 77.42,
+      "sell": 79.75,
+      "buyPerChi": 7.74,
+      "sellPerChi": 7.97,
+      "change": -0.59
     },
     {
       "id": "doji_hcm",
       "brand": "DOJI",
       "name": "DOJI Hưng Thịnh Vượng 9999 (TP.HCM)",
       "city": "Toàn quốc",
-      "buy": 133.0,
-      "sell": 138.0,
-      "buyPerChi": 13.3,
-      "sellPerChi": 13.8,
-      "change": 0.0
+      "buy": 132.5,
+      "sell": 137.0,
+      "buyPerChi": 13.25,
+      "sellPerChi": 13.7,
+      "change": -1.0
     },
     {
       "id": "btmc_rong",
       "brand": "Bảo Tín Minh Châu",
       "name": "Vàng Rồng Thăng Long",
       "city": "Toàn quốc",
-      "buy": 133.2,
-      "sell": 137.7,
-      "buyPerChi": 13.32,
-      "sellPerChi": 13.77,
-      "change": 0.0
+      "buy": 133.0,
+      "sell": 137.5,
+      "buyPerChi": 13.3,
+      "sellPerChi": 13.75,
+      "change": -0.2
     },
     {
       "id": "gold_9999",
       "brand": "Thị Trường",
       "name": "Vàng 24K (99.99% - Nữ trang)",
       "city": "Toàn quốc",
-      "buy": 132.46,
-      "sell": 136.42,
-      "buyPerChi": 13.25,
-      "sellPerChi": 13.64,
-      "change": 0.0
+      "buy": 131.47,
+      "sell": 135.43,
+      "buyPerChi": 13.15,
+      "sellPerChi": 13.54,
+      "change": -0.99
     }
   ]
 }
