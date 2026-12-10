@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-09T21:03:32.646847+07:00",
-  "updatedDate": "2026-12-09",
-  "updatedTime": "21:03:32 (GMT+7)",
+  "updatedAt": "2026-12-10T23:14:51.321411+07:00",
+  "updatedDate": "2026-12-10",
+  "updatedTime": "23:14:51 (GMT+7)",
   "source": "Thị trường Vàng Việt Nam & Tổng hợp Trực tuyến",
   "unit": "triệu đồng / lượng",
   "items": [
@@ -32,11 +32,11 @@
       "brand": "DOJI",
       "name": "DOJI Hưng Thịnh Vượng 9999",
       "city": "Toàn quốc",
-      "buy": 132.0,
-      "sell": 136.0,
-      "buyPerChi": 13.2,
-      "sellPerChi": 13.6,
-      "change": -0.5
+      "buy": 132.5,
+      "sell": 136.5,
+      "buyPerChi": 13.25,
+      "sellPerChi": 13.65,
+      "change": 0.5
     },
     {
       "id": "pnj_gold",
@@ -47,7 +47,7 @@
       "sell": 133.0,
       "buyPerChi": 12.8,
       "sellPerChi": 13.3,
-      "change": -0.6
+      "change": 0.0
     },
     {
       "id": "gold_18k",
@@ -76,11 +76,11 @@
       "brand": "DOJI",
       "name": "DOJI Hưng Thịnh Vượng 9999 (TP.HCM)",
       "city": "Toàn quốc",
-      "buy": 132.0,
-      "sell": 136.0,
-      "buyPerChi": 13.2,
-      "sellPerChi": 13.6,
-      "change": -0.5
+      "buy": 132.5,
+      "sell": 136.5,
+      "buyPerChi": 13.25,
+      "sellPerChi": 13.65,
+      "change": 0.5
     },
     {
       "id": "btmc_rong",
