@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-12T23:20:51.428682+07:00",
-  "updatedDate": "2026-12-12",
-  "updatedTime": "23:20:51 (GMT+7)",
+  "updatedAt": "2026-12-13T22:21:01.476262+07:00",
+  "updatedDate": "2026-12-13",
+  "updatedTime": "22:21:01 (GMT+7)",
   "source": "Thị trường Vàng Việt Nam & Tổng hợp Trực tuyến",
   "unit": "triệu đồng / lượng",
   "items": [
@@ -14,7 +14,7 @@
       "sell": 136.0,
       "buyPerChi": 13.2,
       "sellPerChi": 13.6,
-      "change": 0.7
+      "change": 0.0
     },
     {
       "id": "sjc_nhan",
@@ -25,7 +25,7 @@
       "sell": 135.8,
       "buyPerChi": 13.18,
       "sellPerChi": 13.58,
-      "change": 0.7
+      "change": 0.0
     },
     {
       "id": "doji_hn",
@@ -47,7 +47,7 @@
       "sell": 134.0,
       "buyPerChi": 12.9,
       "sellPerChi": 13.4,
-      "change": 2.0
+      "change": 0.0
     },
     {
       "id": "gold_18k",
@@ -58,7 +58,7 @@
       "sell": 101.85,
       "buyPerChi": 9.88,
       "sellPerChi": 10.18,
-      "change": 0.53
+      "change": 0.0
     },
     {
       "id": "gold_14k",
@@ -69,7 +69,7 @@
       "sell": 79.17,
       "buyPerChi": 7.68,
       "sellPerChi": 7.92,
-      "change": 0.41
+      "change": 0.0
     },
     {
       "id": "doji_hcm",
@@ -91,7 +91,7 @@
       "sell": 136.0,
       "buyPerChi": 13.2,
       "sellPerChi": 13.6,
-      "change": 1.0
+      "change": 0.0
     },
     {
       "id": "gold_9999",
@@ -102,7 +102,7 @@
       "sell": 134.44,
       "buyPerChi": 13.05,
       "sellPerChi": 13.44,
-      "change": 0.69
+      "change": 0.0
     }
   ]
 }
