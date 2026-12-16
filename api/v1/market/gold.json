@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-16T04:03:39.057242+07:00",
+  "updatedAt": "2026-12-16T20:03:33.119376+07:00",
   "updatedDate": "2026-12-16",
-  "updatedTime": "04:03:39 (GMT+7)",
+  "updatedTime": "20:03:33 (GMT+7)",
   "source": "Thị trường Vàng Việt Nam & Tổng hợp Trực tuyến",
   "unit": "triệu đồng / lượng",
   "items": [
@@ -32,21 +32,21 @@
       "brand": "DOJI",
       "name": "DOJI Hưng Thịnh Vượng 9999",
       "city": "Toàn quốc",
-      "buy": 131.0,
-      "sell": 135.0,
-      "buyPerChi": 13.1,
-      "sellPerChi": 13.5,
-      "change": 0.3
+      "buy": 130.5,
+      "sell": 134.5,
+      "buyPerChi": 13.05,
+      "sellPerChi": 13.45,
+      "change": -0.5
     },
     {
       "id": "pnj_gold",
       "brand": "PNJ",
       "name": "Vàng PNJ 24K (Trơn / Ép vỉ)",
       "city": "Toàn quốc",
-      "buy": 126.0,
-      "sell": 131.0,
-      "buyPerChi": 12.6,
-      "sellPerChi": 13.1,
+      "buy": 125.0,
+      "sell": 130.0,
+      "buyPerChi": 12.5,
+      "sellPerChi": 13.0,
       "change": -1.0
     },
     {
@@ -76,22 +76,22 @@
       "brand": "DOJI",
       "name": "DOJI Hưng Thịnh Vượng 9999 (TP.HCM)",
       "city": "Toàn quốc",
-      "buy": 131.0,
-      "sell": 135.0,
-      "buyPerChi": 13.1,
-      "sellPerChi": 13.5,
-      "change": 0.3
+      "buy": 130.5,
+      "sell": 134.5,
+      "buyPerChi": 13.05,
+      "sellPerChi": 13.45,
+      "change": -0.5
     },
     {
       "id": "btmc_rong",
       "brand": "Bảo Tín Minh Châu",
       "name": "Vàng Rồng Thăng Long",
       "city": "Toàn quốc",
-      "buy": 131.0,
-      "sell": 135.0,
-      "buyPerChi": 13.1,
-      "sellPerChi": 13.5,
-      "change": 0.0
+      "buy": 130.7,
+      "sell": 134.7,
+      "buyPerChi": 13.07,
+      "sellPerChi": 13.47,
+      "change": -0.3
     },
     {
       "id": "gold_9999",
