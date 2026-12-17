@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-17T14:57:49.215594+07:00",
+  "updatedAt": "2026-12-17T23:11:44.702428+07:00",
   "updatedDate": "2026-12-17",
-  "updatedTime": "14:57:49 (GMT+7)",
+  "updatedTime": "23:11:44 (GMT+7)",
   "source": "Thị trường Vàng Việt Nam & Tổng hợp Trực tuyến",
   "unit": "triệu đồng / lượng",
   "items": [
@@ -87,11 +87,11 @@
       "brand": "Bảo Tín Minh Châu",
       "name": "Vàng Rồng Thăng Long",
       "city": "Toàn quốc",
-      "buy": 130.7,
-      "sell": 134.7,
-      "buyPerChi": 13.07,
-      "sellPerChi": 13.47,
-      "change": 0.0
+      "buy": 130.4,
+      "sell": 134.4,
+      "buyPerChi": 13.04,
+      "sellPerChi": 13.44,
+      "change": -0.3
     },
     {
       "id": "gold_9999",
