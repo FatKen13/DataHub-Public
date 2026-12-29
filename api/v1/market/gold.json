@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-29T15:59:17.412922+07:00",
-  "updatedDate": "2026-12-29",
-  "updatedTime": "15:59:17 (GMT+7)",
+  "updatedAt": "2026-12-30T00:39:04.032546+07:00",
+  "updatedDate": "2026-12-30",
+  "updatedTime": "00:39:04 (GMT+7)",
   "source": "Thị trường Vàng Việt Nam & Tổng hợp Trực tuyến",
   "unit": "triệu đồng / lượng",
   "items": [
@@ -91,7 +91,7 @@
       "sell": 134.2,
       "buyPerChi": 13.02,
       "sellPerChi": 13.42,
-      "change": 0.1
+      "change": 0.0
     },
     {
       "id": "gold_9999",
