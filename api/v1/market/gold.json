@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-30T15:53:45.750826+07:00",
-  "updatedDate": "2026-12-30",
-  "updatedTime": "15:53:45 (GMT+7)",
+  "updatedAt": "2026-12-31T00:24:44.267232+07:00",
+  "updatedDate": "2026-12-31",
+  "updatedTime": "00:24:44 (GMT+7)",
   "source": "Thị trường Vàng Việt Nam & Tổng hợp Trực tuyến",
   "unit": "triệu đồng / lượng",
   "items": [
@@ -14,7 +14,7 @@
       "sell": 133.2,
       "buyPerChi": 12.92,
       "sellPerChi": 13.32,
-      "change": -1.2
+      "change": 0.0
     },
     {
       "id": "sjc_nhan",
@@ -25,7 +25,7 @@
       "sell": 133.0,
       "buyPerChi": 12.9,
       "sellPerChi": 13.3,
-      "change": -1.2
+      "change": 0.0
     },
     {
       "id": "doji_hn",
@@ -36,18 +36,18 @@
       "sell": 133.0,
       "buyPerChi": 12.85,
       "sellPerChi": 13.3,
-      "change": -0.7
+      "change": 0.0
     },
     {
       "id": "pnj_gold",
       "brand": "PNJ",
       "name": "Vàng PNJ 24K (Trơn / Ép vỉ)",
       "city": "Toàn quốc",
-      "buy": 124.0,
-      "sell": 128.5,
-      "buyPerChi": 12.4,
-      "sellPerChi": 12.85,
-      "change": -1.0
+      "buy": 125.0,
+      "sell": 129.5,
+      "buyPerChi": 12.5,
+      "sellPerChi": 12.95,
+      "change": 1.0
     },
     {
       "id": "gold_18k",
@@ -58,7 +58,7 @@
       "sell": 99.75,
       "buyPerChi": 9.68,
       "sellPerChi": 9.97,
-      "change": -0.9
+      "change": 0.0
     },
     {
       "id": "gold_14k",
@@ -69,7 +69,7 @@
       "sell": 77.54,
       "buyPerChi": 7.52,
       "sellPerChi": 7.75,
-      "change": -0.7
+      "change": 0.0
     },
     {
       "id": "doji_hcm",
@@ -80,7 +80,7 @@
       "sell": 133.0,
       "buyPerChi": 12.85,
       "sellPerChi": 13.3,
-      "change": -0.7
+      "change": 0.0
     },
     {
       "id": "btmc_rong",
@@ -91,7 +91,7 @@
       "sell": 133.5,
       "buyPerChi": 12.95,
       "sellPerChi": 13.35,
-      "change": -0.7
+      "change": 0.0
     },
     {
       "id": "gold_9999",
@@ -102,7 +102,7 @@
       "sell": 131.67,
       "buyPerChi": 12.77,
       "sellPerChi": 13.17,
-      "change": -1.19
+      "change": 0.0
     }
   ]
 }
