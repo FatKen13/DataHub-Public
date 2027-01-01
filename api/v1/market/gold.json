@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2027-01-01T16:08:31.958624+07:00",
-  "updatedDate": "2027-01-01",
-  "updatedTime": "16:08:31 (GMT+7)",
+  "updatedAt": "2027-01-02T00:52:21.302832+07:00",
+  "updatedDate": "2027-01-02",
+  "updatedTime": "00:52:21 (GMT+7)",
   "source": "Thị trường Vàng Việt Nam & Tổng hợp Trực tuyến",
   "unit": "triệu đồng / lượng",
   "items": [
@@ -36,7 +36,7 @@
       "sell": 133.5,
       "buyPerChi": 12.9,
       "sellPerChi": 13.35,
-      "change": 0.5
+      "change": 0.0
     },
     {
       "id": "pnj_gold",
@@ -80,7 +80,7 @@
       "sell": 133.5,
       "buyPerChi": 12.9,
       "sellPerChi": 13.35,
-      "change": 0.5
+      "change": 0.0
     },
     {
       "id": "btmc_rong",
